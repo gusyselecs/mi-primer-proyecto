@@ -1,1 +1,2 @@
-hola mundo soy GUDY y estoy aprendiendo Github
+hola mundo soy GUDY y estoy aprendiendo GitHub
+Esta es otra version del archivo
